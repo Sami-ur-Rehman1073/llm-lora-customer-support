@@ -1,0 +1,353 @@
+{
+    "delivery_time": [
+        "How long does shipping take?",
+        "When will my order arrive?",
+        "What is the delivery time?",
+        "How many business days does delivery take?",
+        "How fast is standard shipping?",
+        "What is the estimated arrival date for my order?",
+        "How long until my package gets here?",
+        "What is the average shipping duration?"
+    ],
+
+    "express_delivery": [
+        "How long does express shipping take?",
+        "Do you offer express delivery?",
+        "What is the express delivery time?",
+        "Can I get my order faster?",
+        "Is expedited shipping available?",
+        "How much faster is express delivery?",
+        "What is the fastest shipping option?",
+        "Can I upgrade to express shipping?"
+    ],
+
+    "free_shipping": [
+        "Do you offer free shipping?",
+        "When is shipping free?",
+        "How can I qualify for free shipping?",
+        "What is the minimum order for free shipping?",
+        "Is there a free shipping threshold?",
+        "Do I get free delivery on all orders?",
+        "How much do I need to spend for free shipping?",
+        "Does free shipping apply to international orders?"
+    ],
+
+    "international_shipping": [
+        "Do you ship internationally?",
+        "Can you deliver to other countries?",
+        "Is international shipping available?",
+        "Which countries do you ship to?",
+        "Do you deliver outside the US?",
+        "Can I order from abroad?",
+        "Is worldwide shipping supported?",
+        "Do you ship to my country?"
+    ],
+
+    "tracking_number": [
+        "When do I receive my tracking number?",
+        "Will I get a tracking number?",
+        "How do I receive tracking information?",
+        "Where can I find my tracking number?",
+        "Is a tracking code provided automatically?",
+        "How soon after shipment do I get tracking details?",
+        "Do you send tracking info by email?",
+        "Can I track my package without an account?"
+    ],
+
+    "return_window": [
+        "How many days do I have to return a product?",
+        "What is your return policy?",
+        "Can I return an item after purchase?",
+        "What is the deadline for returns?",
+        "How long is the return period?",
+        "Can I return something after 30 days?",
+        "Until when can I send back a product?",
+        "Is there a time limit on returns?"
+    ],
+
+    "return_condition": [
+        "What condition must a returned item be in?",
+        "Can I return a used product?",
+        "Does the product need its original packaging?",
+        "Can I return an item without the box?",
+        "What are the requirements for a valid return?",
+        "Do returned items need tags attached?",
+        "Can I return a damaged product?",
+        "Is proof of purchase required for returns?"
+    ],
+
+    "refund_processing": [
+        "How long does a refund take?",
+        "When will I receive my refund?",
+        "How many days does refund processing take?",
+        "How soon is money refunded after a return?",
+        "What is the refund turnaround time?",
+        "Do refunds take longer for certain payment methods?",
+        "When does the refund appear in my account?",
+        "How long after approval is a refund issued?"
+    ],
+
+    "non_returnable_items": [
+        "Which products cannot be returned?",
+        "Are gift cards returnable?",
+        "Can I return downloadable software?",
+        "Are digital subscriptions refundable?",
+        "What items are excluded from returns?",
+        "Can I get a refund for digital products?",
+        "Are there any non-refundable items?",
+        "What products are final sale?"
+    ],
+
+    "electronics_warranty": [
+        "How long is the electronics warranty?",
+        "Do electronics come with a warranty?",
+        "What is the warranty period for electronics?",
+        "Are laptops covered by warranty?",
+        "How many years is the electronics guarantee?",
+        "Is there a warranty on gadgets?",
+        "What is covered under the electronics warranty term?",
+        "Does my device have a 1-year warranty?"
+    ],
+
+    "accessories_warranty": [
+        "Do accessories have a warranty?",
+        "How long is the accessories warranty?",
+        "Are accessories covered under warranty?",
+        "What is the warranty period for chargers and cables?",
+        "Do phone cases come with a guarantee?",
+        "How many months is the accessory warranty?",
+        "Are headphones covered by warranty?",
+        "Is there a warranty for small accessories?"
+    ],
+
+    "warranty_coverage": [
+        "What does the warranty cover?",
+        "Which problems are covered by the warranty?",
+        "Does the warranty cover manufacturing defects?",
+        "What kind of damage is included in warranty coverage?",
+        "Are software issues covered under warranty?",
+        "Does the warranty include repairs?",
+        "What malfunctions are eligible for warranty claims?",
+        "Is a replacement covered under warranty?"
+    ],
+
+    "warranty_exclusions": [
+        "What is not covered by the warranty?",
+        "Does the warranty cover water damage?",
+        "Is physical damage covered?",
+        "Are unauthorized repairs covered by warranty?",
+        "Does normal wear and tear void the warranty?",
+        "Is accidental damage excluded from warranty?",
+        "What voids my product warranty?",
+        "Are third-party repairs covered?"
+    ],
+
+    "payment_methods": [
+        "Which payment methods do you accept?",
+        "Can I pay with PayPal?",
+        "Do you accept debit cards?",
+        "Is Apple Pay supported?",
+        "Can I use Google Pay to checkout?",
+        "What credit cards do you accept?",
+        "Do you accept bank transfers?",
+        "What are the accepted forms of payment?"
+    ],
+
+    "payment_currency": [
+        "Which currency do you accept?",
+        "Can I pay in euros?",
+        "What currency are payments processed in?",
+        "Do you support multiple currencies?",
+        "Is pricing shown in USD only?",
+        "Can I checkout in my local currency?",
+        "What currency will I be charged in?",
+        "Do you convert prices to other currencies?"
+    ],
+
+    "payment_security": [
+        "Are online payments secure?",
+        "How are payments protected?",
+        "Is payment information encrypted?",
+        "Is my credit card data safe?",
+        "What security measures protect transactions?",
+        "Do you use SSL encryption for checkout?",
+        "Is it safe to enter my card details on your site?",
+        "How do you protect customer payment data?"
+    ],
+
+    "order_tracking": [
+        "How do I track my order?",
+        "Where can I track my shipment?",
+        "How can I check my delivery status?",
+        "Can I see my order status online?",
+        "Where do I find my order progress?",
+        "Is there a dashboard to track orders?",
+        "How do I check where my package is?",
+        "Can I track my order without logging in?"
+    ],
+
+    "order_cancellation_before_shipping": [
+        "Can I cancel my order before shipping?",
+        "Can I cancel an order that hasn't shipped?",
+        "Is cancellation allowed before shipment?",
+        "How do I cancel an order before it ships?",
+        "Can I stop an order from being processed?",
+        "Is it possible to cancel a pending order?",
+        "Can I change my mind before the order ships?",
+        "What is the process to cancel before dispatch?"
+    ],
+
+    "order_cancellation_after_shipping": [
+        "Can I cancel my order after shipping?",
+        "Can I stop my shipment after dispatch?",
+        "Is cancellation allowed after shipment?",
+        "Can I cancel an order that's already shipped?",
+        "What happens if I want to cancel after dispatch?",
+        "Can I reject a package once it's shipped?",
+        "Is it too late to cancel after shipping?",
+        "Can I recall an order in transit?"
+    ],
+
+    "support_hours": [
+        "What are your support hours?",
+        "When is customer support available?",
+        "What time does support open?",
+        "Are you open on weekends?",
+        "What days is customer service available?",
+        "What time does support close?",
+        "Is support available 24/7?",
+        "When can I reach customer service?"
+    ],
+
+    "support_email": [
+        "What is your support email?",
+        "How can I email customer support?",
+        "Where can I contact support?",
+        "What email address should I use for help?",
+        "How do I reach you by email?",
+        "Is there a customer service email?",
+        "Where do I send support inquiries?",
+        "What's the email for complaints?"
+    ],
+
+    "support_phone": [
+        "Do you have a support phone number?",
+        "How can I call customer support?",
+        "What is your contact number?",
+        "Is there a customer service hotline?",
+        "What number do I call for help?",
+        "Can I speak to someone by phone?",
+        "How do I reach support by telephone?",
+        "What's the phone number for customer service?"
+    ],
+
+    "support_response_time": [
+        "How quickly do you reply?",
+        "When will customer support respond?",
+        "How long does support take to answer?",
+        "What is the average response time?",
+        "How soon can I expect a reply?",
+        "How fast do you answer support tickets?",
+        "Within how many hours will I get a response?",
+        "How long before support gets back to me?"
+    ],
+
+    "in_stock": [
+        "What does In Stock mean?",
+        "Is an in-stock item ready to ship?",
+        "When will an in-stock item be shipped?",
+        "Does in-stock mean immediate shipping?",
+        "How fast are in-stock items dispatched?",
+        "Are in-stock products always available?",
+        "What happens when I order an in-stock item?",
+        "Can in-stock items ship the same day?"
+    ],
+
+    "out_of_stock": [
+        "Can I order an out-of-stock product?",
+        "What happens if an item is out of stock?",
+        "Can I buy unavailable products?",
+        "Will I be notified when an item is back in stock?",
+        "Can I place a backorder for an out-of-stock item?",
+        "Why can't I add an out-of-stock item to cart?",
+        "When will an out-of-stock item be restocked?",
+        "Is there a waitlist for sold-out products?"
+    ],
+
+    "pre_order": [
+        "Can I pre-order products?",
+        "What is a pre-order?",
+        "Are upcoming products available for pre-order?",
+        "How does pre-ordering work?",
+        "When will my pre-order ship?",
+        "Do I pay upfront for a pre-order?",
+        "Can I cancel a pre-order?",
+        "Which items are open for pre-order?"
+    ],
+
+    "student_discount": [
+        "Do students get a discount?",
+        "How much is the student discount?",
+        "How can I get a student discount?",
+        "Do I need proof of enrollment for the student discount?",
+        "Is the student discount available year-round?",
+        "Can I combine the student discount with other offers?",
+        "What percentage off do students receive?",
+        "How do I verify my student status for the discount?"
+    ],
+
+    "seasonal_sales": [
+        "Do you have seasonal sales?",
+        "When are discounts announced?",
+        "Do you offer holiday sales?",
+        "Is there a Black Friday sale?",
+        "How do I find out about upcoming promotions?",
+        "Are there end-of-season discounts?",
+        "Do you run sales during Christmas?",
+        "Where can I see current seasonal deals?"
+    ],
+
+    "coupon_policy": [
+        "Can I use multiple coupons?",
+        "How many coupons can I use?",
+        "Can I combine promotional codes?",
+        "Is there a limit on discount codes per order?",
+        "Can I stack a coupon with a sale price?",
+        "Why won't my second coupon code apply?",
+        "Can I use more than one promo code at checkout?",
+        "Are coupon codes combinable with student discounts?"
+    ],
+
+    "account_registration": [
+        "How do I create an account?",
+        "How can I register?",
+        "What do I need to sign up?",
+        "Is registration required to shop?",
+        "What information is needed to create an account?",
+        "Can I sign up with a social media account?",
+        "Is there a fee to register an account?",
+        "How do I set up a new customer profile?"
+    ],
+
+    "password_reset": [
+        "How do I reset my password?",
+        "I forgot my password.",
+        "Where is the Forgot Password option?",
+        "How can I recover my account password?",
+        "What do I do if I can't log in?",
+        "How do I change my password?",
+        "Will I get an email to reset my password?",
+        "How long does a password reset link last?"
+    ],
+
+    "guest_checkout": [
+        "Can I checkout without an account?",
+        "Do I need to register before ordering?",
+        "Is guest checkout available?",
+        "Can I buy something without signing up?",
+        "Is it possible to order as a guest?",
+        "Do I have to create a profile to purchase?",
+        "Can I place an order without logging in?",
+        "Is account creation mandatory for checkout?"
+    ]
+}

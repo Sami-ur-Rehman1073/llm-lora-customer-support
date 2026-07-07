@@ -1,0 +1,144 @@
+{
+    "delivery_time": [
+        "Standard shipping takes {delivery_time}.",
+        "Your order will usually arrive within {delivery_time}.",
+        "The estimated delivery time is {delivery_time}.",
+        "You can expect delivery in {delivery_time}.",
+        "Most orders are delivered within {delivery_time}.",
+        "Delivery typically takes {delivery_time} from the time your order ships.",
+        "Please allow {delivery_time} for your package to arrive.",
+        "Standard delivery windows range around {delivery_time}."
+    ],
+
+    "express_delivery": [
+        "Express shipping takes {express_delivery}.",
+        "Our express delivery time is {express_delivery}.",
+        "Express orders usually arrive within {express_delivery}.",
+        "If you choose express shipping, delivery takes {express_delivery}.",
+        "With express delivery, your order arrives in {express_delivery}.",
+        "Choosing express shipping shortens delivery to {express_delivery}.",
+        "Express delivery service guarantees arrival within {express_delivery}.",
+        "For faster delivery, our express option takes {express_delivery}."
+    ],
+
+    "free_shipping": [
+        "Free shipping is available for {free_shipping}.",
+        "You qualify for free shipping on {free_shipping}.",
+        "Orders with {free_shipping} receive free standard shipping.",
+        "We offer free shipping on {free_shipping}.",
+        "Free shipping applies automatically to {free_shipping}.",
+        "To get free shipping, your order must qualify as {free_shipping}.",
+        "Enjoy free delivery when your purchase meets {free_shipping}.",
+        "Free standard shipping is offered on {free_shipping}."
+    ],
+
+    "international_shipping": [
+        "International shipping is available to {international_shipping}.",
+        "We currently ship internationally to {international_shipping}.",
+        "International delivery is offered for {international_shipping}.",
+        "Orders can be shipped internationally to {international_shipping}.",
+        "We support international orders to {international_shipping}.",
+        "Global shipping is currently limited to {international_shipping}.",
+        "Customers outside the country can order if they are located in {international_shipping}.",
+        "International delivery coverage includes {international_shipping}."
+    ],
+
+    "tracking_number": [
+        "Your tracking number is {tracking_number}.",
+        "A tracking number is {tracking_number}.",
+        "Tracking information is {tracking_number}.",
+        "You will receive your tracking number {tracking_number}.",
+        "Your shipment's tracking number will be {tracking_number}.",
+        "Tracking details are provided {tracking_number}.",
+        "Once your order ships, your tracking number is {tracking_number}.",
+        "You'll be able to monitor your delivery once your tracking number is {tracking_number}."
+    ],
+
+    "return_window": [
+        "Products can be returned within {return_window}.",
+        "Our return window is {return_window}.",
+        "Customers have {return_window} to return a product.",
+        "Returns are accepted up to {return_window} after purchase.",
+        "You may request a return within {return_window} of receiving your order.",
+        "Our policy allows returns within {return_window} from the delivery date.",
+        "Items must be returned within {return_window} to be eligible for a refund.",
+        "The return period for all purchases is {return_window}."
+    ],
+
+    "return_condition": [
+        "Returned products must be {return_condition}.",
+        "Items are eligible for return only if they are {return_condition}.",
+        "To qualify for a return, the item must be {return_condition}.",
+        "We only accept returns for items that are {return_condition}.",
+        "Please ensure the product is {return_condition} before initiating a return.",
+        "Returns will only be processed if the item is {return_condition}.",
+        "For a successful return, the product needs to be {return_condition}.",
+        "Items not meeting the {return_condition} requirement will not be accepted."
+    ],
+
+    "refund_processing": [
+        "Refunds are processed within {refund_processing}.",
+        "You can expect your refund in {refund_processing}.",
+        "Refund processing usually takes {refund_processing}.",
+        "Once approved, refunds are issued within {refund_processing}.",
+        "Please allow {refund_processing} for your refund to be completed.",
+        "Refunds are typically credited back within {refund_processing}.",
+        "After your return is received, refunds take {refund_processing} to process.",
+        "Your refund should appear in your account within {refund_processing}."
+    ],
+
+    "non_returnable_items": [
+        "The following items cannot be returned: {non_returnable_items}.",
+        "{non_returnable_items} are not eligible for returns.",
+        "Returns are not accepted for {non_returnable_items}.",
+        "Please note that {non_returnable_items} are considered final sale.",
+        "We are unable to accept returns on {non_returnable_items}.",
+        "{non_returnable_items} are excluded from our return policy.",
+        "Due to their nature, {non_returnable_items} cannot be returned or exchanged.",
+        "Our return policy does not cover {non_returnable_items}."
+    ],
+
+    "electronics_warranty": [
+        "Electronics come with a warranty of {electronics_warranty}.",
+        "The electronics warranty lasts {electronics_warranty}.",
+        "Electronic products are covered for {electronics_warranty}.",
+        "You get {electronics_warranty} of warranty coverage on electronics.",
+        "All electronics purchases include a {electronics_warranty} warranty.",
+        "Your electronic device is protected for {electronics_warranty} from the date of purchase.",
+        "We provide {electronics_warranty} of coverage on all electronics.",
+        "Electronics are backed by a manufacturer warranty of {electronics_warranty}."
+    ],
+
+    "accessories_warranty": [
+        "Accessories are covered by a {accessories_warranty} warranty.",
+        "The warranty period for accessories is {accessories_warranty}.",
+        "Accessories include {accessories_warranty} of warranty coverage.",
+        "Accessory purchases come with a {accessories_warranty} warranty.",
+        "All accessories are protected for {accessories_warranty} after purchase.",
+        "We offer {accessories_warranty} of warranty on accessory items.",
+        "Your accessory purchase is covered for {accessories_warranty}.",
+        "Accessories carry a standard warranty of {accessories_warranty}."
+    ],
+
+    "warranty_coverage": [
+        "The warranty covers {warranty_coverage}.",
+        "Warranty protection includes {warranty_coverage}.",
+        "Covered issues include {warranty_coverage}.",
+        "Our warranty applies to {warranty_coverage}.",
+        "You are protected against {warranty_coverage} under this warranty.",
+        "The scope of our warranty coverage includes {warranty_coverage}.",
+        "Warranty claims are honored for {warranty_coverage}.",
+        "This warranty is designed to cover {warranty_coverage}."
+    ],
+
+    "warranty_exclusions": [
+        "The warranty does not cover {warranty_exclusions}.",
+        "Excluded from warranty coverage are {warranty_exclusions}.",
+        "{warranty_exclusions} are not covered under warranty.",
+        "Please note that {warranty_exclusions} void the warranty.",
+        "Warranty claims will be denied for {warranty_exclusions}.",
+        "Our warranty policy excludes {warranty_exclusions}.",
+        "Coverage does not extend to {warranty_exclusions}.",
+        "Issues resulting from {warranty_exclusions} are not eligible for warranty service."
+    ]
+}

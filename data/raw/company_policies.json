@@ -1,0 +1,56 @@
+{
+    "delivery_time": "3-5 business days",
+    "express_delivery": "1-2 business days",
+    "free_shipping": "orders over $50",
+    "shipping_carriers": "UPS, FedEx, USPS, DHL",
+    "international_shipping": "selected countries",
+    "tracking_number": "emailed after shipment",
+    "shipping_delay_notice": "customers notified via email if delays occur",
+
+    "return_window": "30 days",
+    "return_condition": "unused, undamaged, and in the original packaging",
+    "refund_processing": "5-7 business days",
+    "non_returnable_items": "Gift Cards, Downloadable Software, Digital Subscriptions",
+    "exchange_policy": "available for size or color within return window",
+    "damaged_item_policy": "replacement or refund within 7 days of delivery",
+
+    "electronics_warranty": "1 year",
+    "accessories_warranty": "6 months",
+    "warranty_coverage": "manufacturing defects only",
+    "warranty_exclusions": "physical damage, water damage, unauthorized repairs, and normal wear and tear",
+    "extended_warranty": "available for purchase at checkout",
+
+    "payment_methods": "Credit Card, Debit Card, PayPal, Apple Pay, Google Pay",
+    "payment_currency": "USD",
+    "payment_security": "SSL encryption",
+    "price_match_policy": "not available",
+    "sales_tax": "calculated at checkout based on shipping address",
+    "installment_payment": "available through select providers",
+
+    "order_tracking": "customer account dashboard",
+    "order_cancellation_before_shipping": "allowed",
+    "order_cancellation_after_shipping": "not allowed",
+    "order_modification": "allowed only before processing begins",
+    "minimum_order_value": "no minimum required",
+
+    "support_hours": "Monday to Friday, 9 AM to 6 PM",
+    "support_email": "support@technova.com",
+    "support_phone": "+1-800-555-1234",
+    "support_response_time": "within 24 hours",
+    "live_chat_support": "available during support hours",
+
+    "in_stock": "available for immediate shipping",
+    "out_of_stock": "cannot be ordered until restocked",
+    "pre_order": "available for selected products",
+    "restock_notification": "email alert option on product page",
+
+    "student_discount": "10%",
+    "seasonal_sales": "announced on the website",
+    "coupon_policy": "only one coupon per order",
+    "loyalty_program": "points earned on every purchase",
+    "referral_program": "discount for both referrer and referee",
+
+    "account_registration": "valid email address",
+    "password_reset": "Forgot Password option",
+    "guest_checkout": "available"
+}
